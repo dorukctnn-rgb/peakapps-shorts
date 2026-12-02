@@ -1,4 +1,116 @@
 {
   "_doc": "One entry per video. file: path in this repo (1080x1920 mp4, safe area ~900x1400 in the centre). platforms: any of youtube, instagram, x. link: the app's smart link (/indir). not_before: optional ISO time (Istanbul). status: ready | done.",
-  "items": []
+  "items": [
+    {
+      "id": "corpora-a-en",
+      "app": "corpora",
+      "file": "videos/corpora-a-en.mp4",
+      "lang": "en",
+      "link": "https://apps.apple.com/app/id6831326985?ct=shorts",
+      "platforms": [
+        "youtube",
+        "instagram",
+        "x"
+      ],
+      "status": "ready",
+      "title": "Peel the human body back layer by layer (3D anatomy) #shorts",
+      "caption": "Skin, muscle, bone: one dial. Tap any structure for its name, then quiz yourself. Search \"Corpora\" on the App Store.",
+      "youtube": {
+        "title": "Peel the human body back layer by layer (3D anatomy) #shorts",
+        "description": "Skin, muscle, bone, organs: one dial. Tap any structure for its name, see which muscle moves a joint, then quiz yourself.\n\nCorpora: 3D Anatomy Atlas on the App Store: https://apps.apple.com/app/id6831326985?ct=shorts\n\n#anatomy #medstudent #anatomyquiz",
+        "tags": [
+          "anatomy",
+          "3d anatomy",
+          "anatomy app",
+          "med student",
+          "anatomy quiz",
+          "premed",
+          "study",
+          "human body",
+          "muscles",
+          "skeleton"
+        ],
+        "category": "27"
+      },
+      "instagram": {
+        "caption": "Skin, muscle, bone: one dial. Tap any structure for its name, then quiz yourself. Search \"Corpora\" on the App Store (link in bio).\n#anatomy #anatomyquiz #medstudent #studytok #premed"
+      },
+      "x": {
+        "text": "Peel the human body back one layer at a time: skin, muscle, bone, organs. Tap any structure for its name, then quiz yourself. Corpora on the App Store: https://apps.apple.com/app/id6831326985?ct=shorts"
+      }
+    },
+    {
+      "id": "bodyarcade-a-en",
+      "app": "bodyarcade",
+      "file": "videos/bodyarcade-a-en.mp4",
+      "lang": "en",
+      "link": "https://bodyarcade.com/?utm_source=shorts",
+      "platforms": [
+        "youtube",
+        "instagram",
+        "x"
+      ],
+      "status": "ready",
+      "title": "This game only moves when you do #shorts",
+      "caption": "Squat, jump and lean in front of your camera to play. Play at bodyarcade.com.",
+      "youtube": {
+        "title": "This game only moves when you do #shorts",
+        "description": "Squat, jump and lean in front of your camera to play. No controller, no download: BodyArcade runs in your browser.\n\nPlay: https://bodyarcade.com/?utm_source=shorts\n\n#homeworkout #fitnessgame #gamer",
+        "tags": [
+          "fitness game",
+          "home workout",
+          "motion control game",
+          "webcam game",
+          "browser game",
+          "exergame",
+          "fun workout",
+          "gamer",
+          "cardio at home"
+        ],
+        "category": "20"
+      },
+      "instagram": {
+        "caption": "Squat, jump and lean in front of your camera to play. No controller, no download. Play at bodyarcade.com (link in bio).\n#homeworkout #funworkout #fitnessgame #browsergames #gamer"
+      },
+      "x": {
+        "text": "This game only moves when you do. Squat, jump and lean in front of your camera to play BodyArcade in the browser: https://bodyarcade.com/?utm_source=shorts"
+      }
+    },
+    {
+      "id": "roadwake-a-en",
+      "app": "roadwake",
+      "file": "videos/roadwake-a-en.mp4",
+      "lang": "en",
+      "link": "https://apps.apple.com/app/id6828494250?ct=shorts",
+      "platforms": [
+        "youtube",
+        "instagram",
+        "x"
+      ],
+      "status": "ready",
+      "title": "Your iPhone is already a dash cam #shorts",
+      "caption": "Mount it, open it, it records. Tap or shake to lock an event. Search \"Roadwake\" on the App Store.",
+      "youtube": {
+        "title": "Your iPhone is already a dash cam #shorts",
+        "description": "Mount it, open it, it records in loops. Tap or shake to lock an event, then share the incident pack in one tap.\n\nRoadwake: Dash Cam Recorder on the App Store: https://apps.apple.com/app/id6828494250?ct=shorts\n\n#dashcam #iphonehacks #drivingtips",
+        "tags": [
+          "dash cam",
+          "iphone dash cam",
+          "dashcam app",
+          "car camera",
+          "driving tips",
+          "iphone hacks",
+          "road safety",
+          "car accident"
+        ],
+        "category": "2"
+      },
+      "instagram": {
+        "caption": "Mount it, open it, it records. Tap or shake to lock an event. Search \"Roadwake\" on the App Store (link in bio).\n#dashcam #iphonehacks #drivingtips #carcamera #roadsafety"
+      },
+      "x": {
+        "text": "Your iPhone is already a dash cam. Roadwake records in loops and locks events with a shake: https://apps.apple.com/app/id6828494250?ct=shorts"
+      }
+    }
+  ]
 }
