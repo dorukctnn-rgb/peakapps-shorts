@@ -1,0 +1,5 @@
+last-run.txt
+__pycache__/
+*.pyc
+.env
+secrets/

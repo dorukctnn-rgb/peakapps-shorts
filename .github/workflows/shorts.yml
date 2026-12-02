@@ -1,0 +1,80 @@
+name: shorts
+
+# Three runs a day (Istanbul 09:17, 16:47, 20:23). Each platform gets at most one post per day;
+# the later runs only retry what failed earlier. Publishing stays off until the repo variable PUBLISH is "true".
+on:
+  schedule:
+    - cron: "17 6 * * *"
+    - cron: "47 13 * * *"
+    - cron: "23 17 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only check auth, never post"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: shorts
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Check auth and post
+        id: post
+        continue-on-error: true
+        env:
+          PUBLISH: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && 'false' || vars.PUBLISH || 'false' }}
+          X_ENABLED: ${{ vars.X_ENABLED || 'false' }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
+          X_REFRESH_TOKEN: ${{ secrets.X_REFRESH_TOKEN }}
+          X_VAULT_KEY: ${{ secrets.X_VAULT_KEY }}
+        run: python -m runner.main
+
+      - name: Save ledger
+        if: always()
+        run: |
+          git config user.name "shorts-runner"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A ledger videos
+          if git diff --cached --quiet; then echo "nothing to save"; exit 0; fi
+          git commit -m "ledger: $(date -u +%F' '%H:%M) run"
+          git pull --rebase --quiet && git push
+
+      # Loud but quiet: the first failure of a day opens one issue and fails the run.
+      # Later failures the same day only add a warning to the run, so there is no mail storm.
+      - name: Report failure (one issue per day)
+        if: steps.post.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          day=$(TZ=Europe/Istanbul date +%F)
+          title="Runner failure $day"
+          if gh issue list --state all --search "\"$title\" in:title" --json number --jq '.[0].number' | grep -q .; then
+            echo "::warning::$title already reported"
+            exit 0
+          fi
+          gh issue create --title "$title" --body-file last-run.txt
+          exit 1

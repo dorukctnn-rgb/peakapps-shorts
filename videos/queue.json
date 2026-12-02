@@ -1,0 +1,4 @@
+{
+  "_doc": "One entry per video. file: path in this repo (1080x1920 mp4, safe area ~900x1400 in the centre). platforms: any of youtube, instagram, x. link: the app's smart link (/indir). not_before: optional ISO time (Istanbul). status: ready | done.",
+  "items": []
+}
