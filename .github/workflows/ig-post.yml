@@ -1,0 +1,36 @@
+# One Instagram Reel now, outside the daily queue: a video file already in videos/ and its caption.
+# Used for one-off posts (for example the UGC studio's videos); the daily runner and its ledger are untouched.
+name: ig-post
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        description: file name in videos/
+        required: true
+      caption:
+        description: caption with at most 5 hashtags
+        required: true
+permissions:
+  contents: read
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: post
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          FILE: ${{ inputs.file }}
+          CAPTION: ${{ inputs.caption }}
+        run: |
+          url="https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${GITHUB_SHA}/videos/${FILE}"
+          curl -sfI "$url" >/dev/null
+          URL="$url" python -c "import os,json; from runner.instagram_pub import publish; print('POSTED', json.dumps(publish(os.environ['URL'], {'caption': os.environ['CAPTION']})))"
+        shell: bash
