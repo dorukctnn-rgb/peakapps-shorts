@@ -46,6 +46,7 @@ def _next_item(queue: list, ledger: list, platform: str) -> dict | None:
     now = datetime.now(TZ).isoformat()
     pending = [it for it in queue if it.get("status", "ready") == "ready"
                and platform in it.get("platforms", list(PUB))
+               and not it.get("slot")  # slot items have their own lane
                and it.get("not_before", "") <= now
                and not _posted(ledger, it["id"], platform)]
     if not pending:
@@ -53,6 +54,24 @@ def _next_item(queue: list, ledger: list, platform: str) -> dict | None:
     last = next((e for e in reversed(ledger) if e["platform"] == platform and e.get("ok")), None)
     last_app = next((it.get("app") for it in queue if last and it["id"] == last["item"]), None)
     return next((it for it in pending if it.get("app") != last_app), pending[0])  # rotate apps
+
+
+def _slot_item(queue: list, ledger: list, platform: str) -> dict | None:
+    """Viral-format lane (17 Dec 2026): items with an exact "slot" time (ISO, Istanbul offset).
+    Instagram posts once the slot has passed. YouTube uploads up to 36 h early as private with publishAt=slot,
+    so the Short goes public on time even when a GitHub cron run is late. Slot posts do not count toward DAILY_CAP."""
+    now = datetime.now(TZ)
+    due = []
+    for it in queue:
+        if it.get("status", "ready") != "ready" or not it.get("slot") or platform not in it.get("platforms", list(PUB)):
+            continue
+        if _posted(ledger, it["id"], platform):
+            continue
+        slot = datetime.fromisoformat(it["slot"])
+        horizon = 36 * 3600 if platform == "youtube" else 0
+        if (slot - now).total_seconds() <= horizon:
+            due.append((slot, it))
+    return min(due, key=lambda x: x[0])[1] if due else None
 
 
 def _public_url(rel: str) -> str:
@@ -79,6 +98,32 @@ def _scrub(text: str) -> str:
         if len(v) > 8:
             text = text.replace(v, "***")
     return text
+
+
+def _post_one(p: str, item: dict, ledger: list, today: str, lines: list, lane: str = "daily") -> bool:
+    entry = {"item": item["id"], "app": item.get("app"), "platform": p, "day": today,
+             "at": datetime.now(TZ).isoformat(timespec="seconds")}
+    if lane != "daily":
+        entry["lane"] = lane
+    try:
+        path = str(ROOT / item["file"])
+        it = dict(item)
+        if p == "youtube" and item.get("slot"):
+            slot = datetime.fromisoformat(item["slot"])
+            if (slot - datetime.now(TZ)).total_seconds() > 600:
+                it["_publish_at"] = slot.astimezone(ZoneInfo("UTC")).strftime("%Y-%m-%dT%H:%M:%SZ")
+                entry["publish_at"] = item["slot"]
+        res = PUB[p].publish(_public_url(item["file"]) if p == "instagram" else path, it)
+        entry.update(ok=True, **res)
+        lines.append(f"- {p}: posted {item['id']} ({lane}) {res.get('url')}")
+        ok = True
+    except Exception as e:
+        entry.update(ok=False, error=f"{type(e).__name__}: {str(e)[:300]}")
+        lines.append(f"- {p}: post FAILED {item['id']} ({lane}): {entry['error']}")
+        print(_scrub(traceback.format_exc()))
+        ok = False
+    ledger.append(entry)
+    return ok
 
 
 def main() -> int:
@@ -109,7 +154,11 @@ def main() -> int:
         for p in platforms:
             if not ready.get(p):
                 continue
-            done_today = sum(1 for e in ledger if e["platform"] == p and e.get("ok") and e["day"] == today)
+            slot_item = _slot_item(queue, ledger, p)
+            if slot_item:
+                _post_one(p, slot_item, ledger, today, lines, lane="slot")
+            done_today = sum(1 for e in ledger if e["platform"] == p and e.get("ok") and e["day"] == today
+                             and e.get("lane") != "slot")
             if done_today >= DAILY_CAP[p]:
                 lines.append(f"- {p}: daily cap reached ({done_today})")
                 continue
@@ -117,19 +166,8 @@ def main() -> int:
             if not item:
                 lines.append(f"- {p}: queue empty")
                 continue
-            entry = {"item": item["id"], "app": item.get("app"), "platform": p, "day": today,
-                     "at": datetime.now(TZ).isoformat(timespec="seconds")}
-            try:
-                path = str(ROOT / item["file"])
-                res = PUB[p].publish(_public_url(item["file"]) if p == "instagram" else path, item)
-                entry.update(ok=True, **res)
-                lines.append(f"- {p}: posted {item['id']} {res.get('url')}")
-            except Exception as e:
+            if not _post_one(p, item, ledger, today, lines):
                 failed = True
-                entry.update(ok=False, error=f"{type(e).__name__}: {str(e)[:300]}")
-                lines.append(f"- {p}: post FAILED {item['id']}: {entry['error']}")
-                print(_scrub(traceback.format_exc()))
-            ledger.append(entry)
 
         # Clean up: a video posted everywhere it was meant to go leaves the repo (the ledger keeps the record).
         for it in queue:

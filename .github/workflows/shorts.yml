@@ -7,6 +7,11 @@ on:
     - cron: "17 6 * * *"
     - cron: "47 13 * * *"
     - cron: "23 17 * * *"
+    # Viral-format slot lane (17 Dec 2026): Istanbul 10:00, 12:20, 14:40 (+ one late retry).
+    - cron: "0 7 * * *"
+    - cron: "20 9 * * *"
+    - cron: "40 11 * * *"
+    - cron: "30 12 * * *"
   workflow_dispatch:
     inputs:
       dry_run:

@@ -2,6 +2,270 @@
   "_doc": "One entry per video. file: path in this repo (1080x1920 mp4, safe area ~900x1400 in the centre). platforms: any of youtube, instagram, x. link: the app's smart link (/indir). not_before: optional ISO time (Istanbul). status: ready | done.",
   "items": [
     {
+      "id": "corpora-v-c2",
+      "app": "corpora",
+      "file": "videos/corpora-v-c2.mp4",
+      "lang": "en",
+      "link": "https://get.peakappsstudio.com/corpora?ct=yt-c2",
+      "platforms": [
+        "youtube",
+        "instagram"
+      ],
+      "status": "ready",
+      "slot": "2026-12-19T14:40:00+03:00",
+      "title": "When the anatomy textbook stops working #shorts",
+      "caption": "Peel the body layer by layer, tap any part for its name, fade everything else, then quiz yourself. Search \"Corpora\" on the App Store.",
+      "youtube": {
+        "title": "When the anatomy textbook stops working #shorts",
+        "description": "Peel the body layer by layer, tap any part for its name, fade everything else, then quiz yourself.\n\nSearch \"Corpora\" on the App Store.\nCorpora: https://get.peakappsstudio.com/corpora?ct=yt-c2\n\nIllustrations: Gray's Anatomy (1918), public domain.\n\n#anatomyquiz #anatomy #medstudent",
+        "tags": [
+          "anatomy",
+          "anatomy quiz",
+          "3d anatomy",
+          "med student",
+          "anatomy app",
+          "muscles",
+          "study tips",
+          "premed"
+        ],
+        "category": "27"
+      },
+      "instagram": {
+        "caption": "Peel the body layer by layer, tap any part for its name, fade everything else, then quiz yourself. Search \"Corpora\" on the App Store. Link in bio. Illustrations: Gray's Anatomy (1918), public domain.\n#anatomyquiz #anatomy #medstudent #studytok #3danatomy"
+      },
+      "tiktok": {
+        "caption": "Peel the body layer by layer, tap any part for its name, fade everything else, then quiz yourself. Search \"Corpora\" on the App Store. Illustrations: Gray's Anatomy (1918), public domain.",
+        "tags": [
+          "#anatomyquiz",
+          "#anatomy",
+          "#medstudent",
+          "#studytok",
+          "#3danatomy"
+        ]
+      },
+      "lane": "viral-17ara"
+    },
+    {
+      "id": "kinoshelf-v-k2",
+      "app": "kinoshelf",
+      "file": "videos/kinoshelf-v-k2.mp4",
+      "lang": "en",
+      "link": "https://get.peakappsstudio.com/kinoshelf?ct=yt-k2",
+      "platforms": [
+        "youtube",
+        "instagram"
+      ],
+      "status": "ready",
+      "slot": "2026-12-19T12:20:00+03:00",
+      "title": "Jellyfin, but every film has subtitles in your language #shorts",
+      "caption": "Switch subtitle languages on your own Jellyfin films in two taps. Search \"Kinoshelf\" on the App Store.",
+      "youtube": {
+        "title": "Jellyfin, but every film has subtitles in your language #shorts",
+        "description": "Switch subtitle languages on your own Jellyfin films in two taps.\n\nSearch \"Kinoshelf\" on the App Store.\nKinoshelf: https://get.peakappsstudio.com/kinoshelf?ct=yt-k2\n\nFilm: Sintel, Blender Foundation (CC BY 3.0).\n\n#jellyfin #homelab #selfhosted",
+        "tags": [
+          "jellyfin",
+          "jellyfin app",
+          "homelab",
+          "home server",
+          "self hosted",
+          "media server",
+          "plex alternative",
+          "iphone"
+        ],
+        "category": "28"
+      },
+      "instagram": {
+        "caption": "Switch subtitle languages on your own Jellyfin films in two taps. Search \"Kinoshelf\" on the App Store. Link in bio. Film: Sintel, Blender Foundation (CC BY 3.0).\n#jellyfin #homelab #selfhosted #homeserver #movienight"
+      },
+      "tiktok": {
+        "caption": "Switch subtitle languages on your own Jellyfin films in two taps. Search \"Kinoshelf\" on the App Store. Film: Sintel, Blender Foundation (CC BY 3.0).",
+        "tags": [
+          "#jellyfin",
+          "#homelab",
+          "#selfhosted",
+          "#homeserver",
+          "#movienight"
+        ]
+      },
+      "lane": "viral-17ara"
+    },
+    {
+      "id": "glidecue-v-g2",
+      "app": "glidecue",
+      "file": "videos/glidecue-v-g2.mp4",
+      "lang": "en",
+      "link": "https://get.peakappsstudio.com/glidecue?ct=yt-g2",
+      "platforms": [
+        "youtube",
+        "instagram"
+      ],
+      "status": "ready",
+      "slot": "2026-12-19T10:00:00+03:00",
+      "title": "Bad, better, good, best: how you sound on camera #shorts",
+      "caption": "Glidecue checks your pace, pauses and filler words on every take. Search \"Glidecue\" on the App Store or Google Play.",
+      "youtube": {
+        "title": "Bad, better, good, best: how you sound on camera #shorts",
+        "description": "Glidecue checks your pace, pauses and filler words on every take.\n\nSearch \"Glidecue\" on the App Store or Google Play.\nGlidecue: https://get.peakappsstudio.com/glidecue?ct=yt-g2\n\n#teleprompter #publicspeaking #speakingtips",
+        "tags": [
+          "teleprompter",
+          "teleprompter app",
+          "public speaking",
+          "speaking tips",
+          "content creator",
+          "talk to camera",
+          "speech",
+          "iphone apps"
+        ],
+        "category": "26"
+      },
+      "instagram": {
+        "caption": "Glidecue checks your pace, pauses and filler words on every take. Search \"Glidecue\" on the App Store or Google Play. Link in bio.\n#teleprompter #publicspeaking #speakingtips #contentcreatortips #iphoneapps"
+      },
+      "tiktok": {
+        "caption": "Glidecue checks your pace, pauses and filler words on every take. Search \"Glidecue\" on the App Store or Google Play.",
+        "tags": [
+          "#teleprompter",
+          "#publicspeaking",
+          "#speakingtips",
+          "#contentcreatortips",
+          "#iphoneapps"
+        ]
+      },
+      "lane": "viral-17ara"
+    },
+    {
+      "id": "kinoshelf-v-k1",
+      "app": "kinoshelf",
+      "file": "videos/kinoshelf-v-k1.mp4",
+      "lang": "en",
+      "link": "https://get.peakappsstudio.com/kinoshelf?ct=yt-k1",
+      "platforms": [
+        "youtube",
+        "instagram"
+      ],
+      "status": "ready",
+      "slot": "2026-12-18T14:40:00+03:00",
+      "title": "I turned my film collection into my own streaming app #shorts",
+      "caption": "Your Jellyfin library on iPhone and iPad: MKV, HEVC, DTS and styled subtitles play as they are, no conversion, no account. Search \"Kinoshelf\" on the App Store.",
+      "youtube": {
+        "title": "I turned my film collection into my own streaming app #shorts",
+        "description": "Your Jellyfin library on iPhone and iPad: MKV, HEVC, DTS and styled subtitles play as they are, no conversion, no account.\n\nSearch \"Kinoshelf\" on the App Store.\nKinoshelf: https://get.peakappsstudio.com/kinoshelf?ct=yt-k1\n\nFilms: Blender Foundation / Blender Studio (CC BY).\n\n#jellyfin #homelab #selfhosted",
+        "tags": [
+          "jellyfin",
+          "jellyfin app",
+          "homelab",
+          "home server",
+          "self hosted",
+          "media server",
+          "plex alternative",
+          "iphone"
+        ],
+        "category": "28"
+      },
+      "instagram": {
+        "caption": "Your Jellyfin library on iPhone and iPad: MKV, HEVC, DTS and styled subtitles play as they are, no conversion, no account. Search \"Kinoshelf\" on the App Store. Link in bio. Films: Blender Foundation / Blender Studio (CC BY).\n#jellyfin #homelab #selfhosted #homeserver #movienight"
+      },
+      "tiktok": {
+        "caption": "Your Jellyfin library on iPhone and iPad: MKV, HEVC, DTS and styled subtitles play as they are, no conversion, no account. Search \"Kinoshelf\" on the App Store. Films: Blender Foundation / Blender Studio (CC BY).",
+        "tags": [
+          "#jellyfin",
+          "#homelab",
+          "#selfhosted",
+          "#homeserver",
+          "#movienight"
+        ]
+      },
+      "lane": "viral-17ara"
+    },
+    {
+      "id": "glidecue-v-g1",
+      "app": "glidecue",
+      "file": "videos/glidecue-v-g1.mp4",
+      "lang": "en",
+      "link": "https://get.peakappsstudio.com/glidecue?ct=yt-g1",
+      "platforms": [
+        "youtube",
+        "instagram"
+      ],
+      "status": "ready",
+      "slot": "2026-12-18T12:20:00+03:00",
+      "title": "This is your sign to stop memorizing your script #shorts",
+      "caption": "Paste your script, hit record, and the words only move when you talk. Pause, and it waits. Search \"Glidecue\" on the App Store or Google Play.",
+      "youtube": {
+        "title": "This is your sign to stop memorizing your script #shorts",
+        "description": "Paste your script, hit record, and the words only move when you talk. Pause, and it waits.\n\nSearch \"Glidecue\" on the App Store or Google Play.\nGlidecue: https://get.peakappsstudio.com/glidecue?ct=yt-g1\n\n#teleprompter #publicspeaking #speakingtips",
+        "tags": [
+          "teleprompter",
+          "teleprompter app",
+          "public speaking",
+          "speaking tips",
+          "content creator",
+          "talk to camera",
+          "speech",
+          "iphone apps"
+        ],
+        "category": "26"
+      },
+      "instagram": {
+        "caption": "Paste your script, hit record, and the words only move when you talk. Pause, and it waits. Search \"Glidecue\" on the App Store or Google Play. Link in bio.\n#teleprompter #publicspeaking #speakingtips #contentcreatortips #iphoneapps"
+      },
+      "tiktok": {
+        "caption": "Paste your script, hit record, and the words only move when you talk. Pause, and it waits. Search \"Glidecue\" on the App Store or Google Play.",
+        "tags": [
+          "#teleprompter",
+          "#publicspeaking",
+          "#speakingtips",
+          "#contentcreatortips",
+          "#iphoneapps"
+        ]
+      },
+      "lane": "viral-17ara"
+    },
+    {
+      "id": "corpora-v-c1",
+      "app": "corpora",
+      "file": "videos/corpora-v-c1.mp4",
+      "lang": "en",
+      "link": "https://get.peakappsstudio.com/corpora?ct=yt-c1",
+      "platforms": [
+        "youtube",
+        "instagram"
+      ],
+      "status": "ready",
+      "slot": "2026-12-18T10:00:00+03:00",
+      "title": "If you know your anatomy, name this muscle #shorts",
+      "caption": "Comment your answer. Tap any structure in Corpora and it shows you the name. Search \"Corpora\" on the App Store.",
+      "youtube": {
+        "title": "If you know your anatomy, name this muscle #shorts",
+        "description": "Comment your answer. Tap any structure in Corpora and it shows you the name.\n\nSearch \"Corpora\" on the App Store.\nCorpora: https://get.peakappsstudio.com/corpora?ct=yt-c1\n\n#anatomyquiz #anatomy #medstudent",
+        "tags": [
+          "anatomy",
+          "anatomy quiz",
+          "3d anatomy",
+          "med student",
+          "anatomy app",
+          "muscles",
+          "study tips",
+          "premed"
+        ],
+        "category": "27"
+      },
+      "instagram": {
+        "caption": "Comment your answer. Tap any structure in Corpora and it shows you the name. Search \"Corpora\" on the App Store. Link in bio.\n#anatomyquiz #anatomy #medstudent #studytok #3danatomy"
+      },
+      "tiktok": {
+        "caption": "Comment your answer. Tap any structure in Corpora and it shows you the name. Search \"Corpora\" on the App Store.",
+        "tags": [
+          "#anatomyquiz",
+          "#anatomy",
+          "#medstudent",
+          "#studytok",
+          "#3danatomy"
+        ]
+      },
+      "lane": "viral-17ara"
+    },
+    {
       "id": "corpora-a-en",
       "app": "corpora",
       "file": "videos/corpora-a-en.mp4",

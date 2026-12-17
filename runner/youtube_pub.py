@@ -33,6 +33,8 @@ def publish(video_path: str, item: dict) -> dict:
                     "tags": (yt.get("tags") or [])[:30], "categoryId": yt.get("category", "28")},
         "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False},
     }
+    if item.get("_publish_at"):  # slot lane: private now, public at the slot time
+        body["status"].update(privacyStatus="private", publishAt=item["_publish_at"])
     if item.get("lang"):
         body["snippet"].update(defaultLanguage=item["lang"], defaultAudioLanguage=item["lang"])
     media = MediaFileUpload(video_path, mimetype="video/mp4", chunksize=8 * 1024 * 1024, resumable=True)
