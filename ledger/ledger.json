@@ -354,5 +354,37 @@
     "ok": true,
     "id": "8JpjRMLV2bo",
     "url": "https://youtube.com/shorts/8JpjRMLV2bo"
+  },
+  {
+    "item": "glidecue-v-g2",
+    "app": "glidecue",
+    "platform": "youtube",
+    "day": "2026-12-18",
+    "at": "2026-12-18T00:18:06+03:00",
+    "lane": "slot",
+    "publish_at": "2026-12-19T10:00:00+03:00",
+    "ok": true,
+    "id": "JmR67l7nRIg",
+    "url": "https://youtube.com/shorts/JmR67l7nRIg"
+  },
+  {
+    "item": "ovenly-a-en",
+    "app": "ovenly",
+    "platform": "youtube",
+    "day": "2026-12-18",
+    "at": "2026-12-18T00:18:08+03:00",
+    "ok": true,
+    "id": "rGxLopm3z8M",
+    "url": "https://youtube.com/shorts/rGxLopm3z8M"
+  },
+  {
+    "item": "ovenly-a-en",
+    "app": "ovenly",
+    "platform": "instagram",
+    "day": "2026-12-18",
+    "at": "2026-12-18T00:18:09+03:00",
+    "ok": true,
+    "id": "17952853926072059",
+    "url": "https://www.instagram.com/reel/DhEIEuYNDrv/"
   }
 ]
