@@ -386,5 +386,28 @@
     "ok": true,
     "id": "17952853926072059",
     "url": "https://www.instagram.com/reel/DhEIEuYNDrv/"
+  },
+  {
+    "item": "kinoshelf-v-k2",
+    "app": "kinoshelf",
+    "platform": "youtube",
+    "day": "2026-12-18",
+    "at": "2026-12-18T15:59:38+03:00",
+    "lane": "slot",
+    "publish_at": "2026-12-19T12:20:00+03:00",
+    "ok": true,
+    "id": "l-XMgMwEqqI",
+    "url": "https://youtube.com/shorts/l-XMgMwEqqI"
+  },
+  {
+    "item": "corpora-v-c1",
+    "app": "corpora",
+    "platform": "instagram",
+    "day": "2026-12-18",
+    "at": "2026-12-18T15:59:41+03:00",
+    "lane": "slot",
+    "ok": true,
+    "id": "18120158009613698",
+    "url": "https://www.instagram.com/reel/DhFz0zwzd1t/"
   }
 ]
