@@ -2,6 +2,52 @@
   "_doc": "One entry per video. file: path in this repo (1080x1920 mp4, safe area ~900x1400 in the centre). platforms: any of youtube, instagram, x. link: the app's smart link (/indir). not_before: optional ISO time (Istanbul). status: ready | done.",
   "items": [
     {
+      "id": "tuffer-v-01-dev",
+      "app": "tuffer",
+      "file": "videos/tuffer-v-01-dev.mp4",
+      "lang": "en",
+      "link": "https://go.peakappsstudio.com/tuffer/youtube",
+      "platforms": [
+        "youtube",
+        "instagram"
+      ],
+      "status": "ready",
+      "slot": "2026-12-25T09:25:00+03:00",
+      "title": "Leg day now has a boss fight #shorts",
+      "caption": "You squat, the giant swings over your head. You lunge, its fist hits the dirt. You punch, the rock cracks. Your phone's camera counts every rep and turns it into a move in the game. Search \"TUFFER\" on the App Store.",
+      "youtube": {
+        "title": "Leg day now has a boss fight #shorts",
+        "description": "You squat, the giant swings over your head. You lunge, its fist hits the dirt. You punch, the rock cracks. Your phone's camera counts every rep and turns it into a move in the game.\n\nTUFFER is on the App Store for iPhone, iPad and Apple Watch: https://go.peakappsstudio.com/tuffer/youtube\n\nWorkout clips are sample footage. The fight is from the app.\n\n#legday #homeworkout #squats",
+        "tags": [
+          "leg day",
+          "leg day workout",
+          "home workout",
+          "squats",
+          "squat challenge",
+          "dumbbell workout",
+          "workout game",
+          "fitness game",
+          "boxing workout",
+          "gym at home"
+        ],
+        "category": "17"
+      },
+      "instagram": {
+        "caption": "You squat, the giant swings over your head. You lunge, its fist hits the dirt. You punch, the rock cracks. Your phone's camera counts every rep and turns it into a move in the game. Search \"TUFFER\" on the App Store.\nWorkout clips are sample footage. The fight is from the app.\n\n#legday #homeworkout #squats #dumbbellworkout #fitnessgame"
+      },
+      "tiktok": {
+        "caption": "You squat, the giant swings over your head. You lunge, its fist hits the dirt. You punch, the rock cracks. Your phone's camera counts every rep and turns it into a move in the game. Search \"TUFFER\" on the App Store.",
+        "tags": [
+          "#legday",
+          "#homeworkout",
+          "#squats",
+          "#gymtok",
+          "#fitnessgame"
+        ]
+      },
+      "lane": "tuffer-25ara"
+    },
+    {
       "id": "corpora-v-c2",
       "app": "corpora",
       "file": "videos/corpora-v-c2.mp4",
@@ -1467,7 +1513,7 @@
         "instagram",
         "x"
       ],
-      "status": "ready",
+      "status": "hold",
       "title": "5 reasons to measure your body, not just weigh it #shorts",
       "caption": "Save this before your next weigh-in. Search \"Leano\" on the App Store.",
       "youtube": {
@@ -1490,7 +1536,8 @@
       },
       "x": {
         "text": "5 reasons to measure, not just weigh. Leano turns your tape into a 3D twin: https://apps.apple.com/app/id6761293700?ct=shorts"
-      }
+      },
+      "why": "25 Dec 2026: Leano is TUFFER 3.0 now, the video shows the old name"
     },
     {
       "id": "claymo-c-en",
