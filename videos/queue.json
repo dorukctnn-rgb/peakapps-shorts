@@ -48,6 +48,98 @@
       "lane": "tuffer-25ara"
     },
     {
+      "id": "tuffer-v-02-reps",
+      "app": "tuffer",
+      "file": "videos/tuffer-v-02-reps.mp4",
+      "lang": "en",
+      "link": "https://go.peakappsstudio.com/tuffer/youtube",
+      "platforms": [
+        "youtube",
+        "instagram"
+      ],
+      "status": "ready",
+      "slot": "2026-12-25T20:00:00+03:00",
+      "title": "Half reps don't count #shorts",
+      "caption": "Your phone's camera watches the squat. Too high, the number stays at 10. Hips down, it turns to 11. After the set you get one thing to fix. Then pick up the dumbbells and log every weight and every rep. Search \"TUFFER\" on the App Store.",
+      "youtube": {
+        "title": "Half reps don't count #shorts",
+        "description": "Your phone's camera watches the squat. Too high, the number stays at 10. Hips down, it turns to 11. After the set you get one thing to fix. Then pick up the dumbbells and log every weight and every rep.\n\nTUFFER is on the App Store for iPhone, iPad and Apple Watch: https://go.peakappsstudio.com/tuffer/youtube\n\nWorkout clips are sample footage. The screens are from the app.\n\n#squats #homeworkout #dumbbellworkout",
+        "tags": [
+          "squat form",
+          "squats",
+          "rep counter",
+          "home workout",
+          "dumbbell workout",
+          "workout log",
+          "gym at home",
+          "leg day",
+          "squat depth",
+          "fitness app"
+        ],
+        "category": "17"
+      },
+      "instagram": {
+        "caption": "Your phone's camera watches the squat. Too high, the number stays at 10. Hips down, it turns to 11. After the set you get one thing to fix. Then pick up the dumbbells and log every weight and every rep. Search \"TUFFER\" on the App Store.\nWorkout clips are sample footage. The screens are from the app.\n\n#squats #homeworkout #dumbbellworkout #legday #squatform"
+      },
+      "tiktok": {
+        "caption": "Your phone's camera watches the squat. Too high, the number stays at 10. Hips down, it turns to 11. After the set you get one thing to fix. Then pick up the dumbbells and log every weight and every rep. Search \"TUFFER\" on the App Store.",
+        "tags": [
+          "#squats",
+          "#squatform",
+          "#homeworkout",
+          "#gymtok",
+          "#dumbbellworkout"
+        ]
+      },
+      "lane": "tuffer-25ara"
+    },
+    {
+      "id": "tuffer-v-03-games",
+      "app": "tuffer",
+      "file": "videos/tuffer-v-03-games.mp4",
+      "lang": "en",
+      "link": "https://go.peakappsstudio.com/tuffer/youtube",
+      "platforms": [
+        "youtube",
+        "instagram"
+      ],
+      "status": "ready",
+      "slot": "2026-12-26T20:00:00+03:00",
+      "title": "Cardio, but it's a video game #shorts",
+      "caption": "Run in place and outrun the avalanche. Punch and the other boxer feels it. Reach up and save the shot. No controller, just your phone's camera and some room to move. Search \"TUFFER\" on the App Store.",
+      "youtube": {
+        "title": "Cardio, but it's a video game #shorts",
+        "description": "Run in place and outrun the avalanche. Punch and the other boxer feels it. Reach up and save the shot. No controller, just your phone's camera and some room to move.\n\nTUFFER is on the App Store for iPhone, iPad and Apple Watch: https://go.peakappsstudio.com/tuffer/youtube\n\nWorkout clips are sample footage. The games are from the app.\n\n#cardio #homeworkout #boxingworkout",
+        "tags": [
+          "cardio",
+          "cardio at home",
+          "home workout",
+          "fitness game",
+          "workout game",
+          "boxing workout",
+          "run in place",
+          "exercise game",
+          "gym at home",
+          "fun workout"
+        ],
+        "category": "17"
+      },
+      "instagram": {
+        "caption": "Run in place and outrun the avalanche. Punch and the other boxer feels it. Reach up and save the shot. No controller, just your phone's camera and some room to move. Search \"TUFFER\" on the App Store.\nWorkout clips are sample footage. The games are from the app.\n\n#cardio #homeworkout #boxingworkout #fitnessgame #workoutmotivation"
+      },
+      "tiktok": {
+        "caption": "Run in place and outrun the avalanche. Punch and the other boxer feels it. Reach up and save the shot. No controller, just your phone's camera and some room to move. Search \"TUFFER\" on the App Store.",
+        "tags": [
+          "#cardio",
+          "#homeworkout",
+          "#boxing",
+          "#fitnessgame",
+          "#gymtok"
+        ]
+      },
+      "lane": "tuffer-25ara"
+    },
+    {
       "id": "corpora-v-c2",
       "app": "corpora",
       "file": "videos/corpora-v-c2.mp4",
