@@ -2350,6 +2350,38 @@
       "x": {
         "text": "Öğretmen not defterinde olması gereken 5 şey: https://play.google.com/store/apps/details?id=com.peakapps.notaula&utm_source=shorts"
       }
+    },
+    {
+      "id": "trailerwreck-tw3-dikey-tr",
+      "app": "trailer-wreck",
+      "file": "videos/trailerwreck-tw3-dikey-tr.mp4",
+      "lang": "tr",
+      "link": "https://go.peakappsstudio.com/trailerwreck/instagram",
+      "platforms": [
+        "instagram"
+      ],
+      "status": "ready",
+      "slot": "2026-12-28T15:20:00+03:00",
+      "caption": "Bu dorsede tek araba kalır. Trailer Wreck Google Play'de.",
+      "instagram": {
+        "caption": "Bu dorsede tek araba kalır. Rampadan çık, yerini koru, herkesi aşağı at. Trailer Wreck Android'de, Google Play'de: \"Trailer Wreck\" ara (bağlantı profilde).\n\nMüzik: \"Heavy Action\", Jason Shaw (audionautix.com), CC BY 4.0\n\n#TrailerWreck #arabaoyunu #yarışoyunu #mobiloyun #keşfet"
+      }
+    },
+    {
+      "id": "trailerwreck-tw3-dikey-en",
+      "app": "trailer-wreck",
+      "file": "videos/trailerwreck-tw3-dikey-en.mp4",
+      "lang": "en",
+      "link": "https://go.peakappsstudio.com/trailerwreck/instagram",
+      "platforms": [
+        "instagram"
+      ],
+      "status": "ready",
+      "slot": "2026-12-28T15:30:00+03:00",
+      "caption": "Only one car gets the trailer. Trailer Wreck is on Google Play.",
+      "instagram": {
+        "caption": "One trailer. Ten cars. Climb the ramp, hold your spot and knock everyone else off. Trailer Wreck is on Google Play for Android: search \"Trailer Wreck\" (link in bio).\n\nMusic: \"Heavy Action\" by Jason Shaw (audionautix.com), CC BY 4.0\n\n#TrailerWreck #cargames #racinggame #mobilegame #androidgames"
+      }
     }
   ]
 }
